@@ -14,7 +14,7 @@
 在你的 AI Agent 中直接说：
 
 ```
-帮我安装 stock-company-analyzer 技能
+帮我安装 stock-company-analyzer 技能:https://github.com/SiliconVictor/victor_skills
 ```
 
 ## License
